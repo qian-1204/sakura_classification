@@ -88,7 +88,7 @@ sakura_classification/
 python app.py
 ```
 
-然后在浏览器中访问：**http://localhost:5000**
+然后在本地浏览器中访问：**http://localhost:5000**
 
 ### 2. 准备数据集（可选）
 
